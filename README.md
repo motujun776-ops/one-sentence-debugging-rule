@@ -23,7 +23,7 @@ node main.ts
 # writes /output/entry.txt
 ```
 
-No dependencies, no network. `main.ts` self-checks the rule before writing: 1–200 characters, exactly one sentence, no leading or trailing whitespace, and exits non-zero if any check fails.
+No dependencies, no network. `main.ts` self-checks the rule before writing: 1–200 characters, exactly one sentence, no leading or trailing whitespace, no links, and exits non-zero if any check fails.
 
 ## Layout
 

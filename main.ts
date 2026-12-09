@@ -51,6 +51,12 @@ if (SENTENCE.includes("\n")) {
   fail("sentence must be a single line");
 }
 
+// Gate: no links — a rule recalled mid-debug must stand on its own
+// text, not point the reader elsewhere.
+if (/https?:\/\/|www\./i.test(SENTENCE)) {
+  fail("sentence must not contain a link");
+}
+
 mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
 writeFileSync(OUTPUT_PATH, SENTENCE, "utf8");
 console.log(SENTENCE);
